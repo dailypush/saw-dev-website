@@ -1,6 +1,6 @@
 {
   "source": "github-actions",
-  "generated_at": "2026-11-29T03:24:30Z",
+  "generated_at": "2026-11-29T04:23:32Z",
   "projects": [
     {
       "key": "sawdevwebsite",
@@ -12,17 +12,6 @@
       "github": "https://github.com/dailypush/saw-dev-website",
       "demo": null,
       "note": "Last pushed 2026-11-29."
-    },
-    {
-      "key": "moosestornadopotatoes",
-      "title": "moosestornadopotatoes",
-      "status": "Active",
-      "description": "Experimental sandbox repo for playful prototypes and rapid idea spikes.",
-      "why": "A low-pressure space to try weird ideas quickly before formalizing them.",
-      "stack": "Python",
-      "github": "https://github.com/dailypush/moosestornadopotatoes",
-      "demo": null,
-      "note": "Last pushed 2026-10-08."
     }
   ]
 }
